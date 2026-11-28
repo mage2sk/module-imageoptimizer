@@ -6,6 +6,8 @@ The module only changes HTML attributes and the DOM. It does not convert images 
 
 Product page: [kishansavaliya.com/magento-2-imageoptimizer.html](https://kishansavaliya.com/magento-2-imageoptimizer.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Adds `loading="lazy"` to `<img>` tags that do not already carry a `loading` attribute, during server-side rendering (strategies "Native" and "Hybrid"). `<img>` text inside `<script>`, `<style>`, `<template>`, `<textarea>`, `<noscript>` and HTML comments is left unchanged and not counted.
@@ -154,7 +156,7 @@ The module creates no database tables, so nothing is left in the schema. The val
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-imageoptimizer.html](https://kishansavaliya.com/magento-2-imageoptimizer.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-imageoptimizer/issues](https://github.com/mage2sk/module-imageoptimizer/issues)
 
